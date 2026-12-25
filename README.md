@@ -1,5 +1,7 @@
 # Markdown → PDF Converter (`md2pdf-desktop`)
 
+<img src="docs/logo.svg" alt="md2pdf-desktop logo" width="120">
+
 A Markdown-to-PDF converter designed for technical documents, with mathematical typesetting, Mermaid diagrams, GitHub Flavored Markdown (GFM) alerts, table formatting, and an IDE-inspired Sidebar renderer.
 
 Three operational surfaces:
